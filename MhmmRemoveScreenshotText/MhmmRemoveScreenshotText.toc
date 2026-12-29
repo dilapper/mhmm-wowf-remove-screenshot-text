@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Mhmm Remove Screenshot Text
+## Notes: Removes the "Screen Captured" message that appears on screen when you take a screenshot. A WoW Forever Addon created by and for the Mhmm Guild, developed using AI. These Addons are simple, lightweight and QOL.
+## Author: dilapper
+## Version: 1.0.0
+## X-Curse-Project-ID: 1915564
+## IconTexture: Interface\AddOns\MhmmRemoveScreenshotText\icon.tga
+
+MhmmRemoveScreenshotText.lua
